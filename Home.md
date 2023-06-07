@@ -3,3 +3,12 @@ Welcome to the public wiki!
 
 
 ***
+
+- monday
+- tuesday
+- wednesday
+
+
+-monday
+-tuesday
+-wednesday
