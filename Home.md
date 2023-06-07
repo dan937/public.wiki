@@ -9,6 +9,6 @@ Welcome to the public wiki!
 - wednesday
 
 
--monday
--tuesday
--wednesday
+* monday
+* tuesday
+* wednesday
